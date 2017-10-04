@@ -9,15 +9,20 @@ Explorer has components listed below;
 * **JsonView :** A view where you can see the hierarchical parsed data. A foldable, colored simple tree. It will help developer to navigate through data easily
 
     For example;
+
 ![explorer.png](./explorer.png)
 
 * **PathView :** A view to show the query url of you selection from the JsonView. It will help developer to create urls easyily for the desired data.
+    
     For example;
+
 ![explorerSelection.png](./explorerSelection.png)
 
 * **QueryView :** A view which will help developer to use and learn query API of the weld. This view must show it's result in a JsonView.
 
-    For example `GET /cars?fields=manufacturer,model,id,color`.
+    For example 
+    
+    `GET /cars?fields=manufacturer,model,id,color`.
 
 
 All operations done at UI must reflect to the URL and the state of the UI must be recoverable from the URL again. Weld only opens Explorer then UI reads the path and query params to restore its state.
